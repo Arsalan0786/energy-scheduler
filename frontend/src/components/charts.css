@@ -1,0 +1,13 @@
+/* ─────────────── Shared Chart styles ────────── */
+.chart-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-note {
+  margin-top: 0.75rem;
+  font-size: 0.67rem;
+  color: var(--text-muted);
+  text-align: center;
+  letter-spacing: 0.02em;
+}
